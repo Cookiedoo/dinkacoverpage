@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Muonyjang Codex</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:100%;height:100%;overflow:hidden;background:#0C0806;display:flex;justify-content:center;align-items:center}
+  svg{width:100%;height:100%;max-height:100vh;display:block}
+
+  /* ── STAR TWINKLE ── */
+  @keyframes tw1{0%,100%{opacity:.9}48%{opacity:.08}52%{opacity:.05}}
+  @keyframes tw2{0%,100%{opacity:.5}28%{opacity:1}72%{opacity:.08}}
+  @keyframes tw3{0%,100%{opacity:.7}18%{opacity:.08}62%{opacity:.95}}
+  @keyframes tw4{0%,100%{opacity:.35}42%{opacity:.92}80%{opacity:.04}}
+  @keyframes tw5{0%,100%{opacity:.82}55%{opacity:.12}}
+  .tw1{animation:tw1 2.6s ease-in-out infinite}
+  .tw2{animation:tw2 3.4s ease-in-out infinite}
+  .tw3{animation:tw3 4.1s ease-in-out infinite}
+  .tw4{animation:tw4 5.0s ease-in-out infinite}
+  .tw5{animation:tw5 1.9s ease-in-out infinite}
+  /* stagger delays */
+  .d0{animation-delay:0s}.d1{animation-delay:.5s}.d2{animation-delay:1s}
+  .d3{animation-delay:1.5s}.d4{animation-delay:2s}.d5{animation-delay:2.5s}
+  .d6{animation-delay:3s}.d7{animation-delay:3.5s}.d8{animation-delay:4s}
+  .d9{animation-delay:4.5s}.d10{animation-delay:5s}.d11{animation-delay:5.5s}
+
+  /* ── CONSTELLATIONS ── */
+  @keyframes con1{0%,100%{opacity:.07}50%{opacity:.28}}
+  @keyframes con2{0%,100%{opacity:.04}50%{opacity:.22}}
+  @keyframes con3{0%,100%{opacity:.05}50%{opacity:.2}}
+  .con1{animation:con1 9s ease-in-out infinite}
+  .con2{animation:con2 11s ease-in-out infinite;animation-delay:3.5s}
+  .con3{animation:con3 13s ease-in-out infinite;animation-delay:7s}
+
+  /* ── MOON ── */
+  @keyframes mglow{0%,100%{opacity:.12}50%{opacity:.26}}
+  .mglow{animation:mglow 5s ease-in-out infinite}
+
+  /* ── DUST PARTICLES ── */
+  @keyframes dust1{0%{transform:translate(0,0);opacity:0}12%{opacity:.6}88%{opacity:.18}100%{transform:translate(10px,-88px);opacity:0}}
+  @keyframes dust2{0%{transform:translate(0,0);opacity:0}15%{opacity:.5}85%{opacity:.15}100%{transform:translate(-7px,-72px);opacity:0}}
+  @keyframes dust3{0%{transform:translate(0,0);opacity:0}10%{opacity:.7}90%{opacity:.2}100%{transform:translate(5px,-80px);opacity:0}}
+  .dp1{animation:dust1 7s ease-in-out infinite}
+  .dp2{animation:dust2 8.5s ease-in-out infinite;animation-delay:1.8s}
+  .dp3{animation:dust3 6.2s ease-in-out infinite;animation-delay:3.6s}
+  .dp4{animation:dust1 9s ease-in-out infinite;animation-delay:.9s}
+  .dp5{animation:dust2 7.5s ease-in-out infinite;animation-delay:5.4s}
+  .dp6{animation:dust3 8s ease-in-out infinite;animation-delay:4.2s}
+  .dp7{animation:dust1 6.8s ease-in-out infinite;animation-delay:2.7s}
+  .dp8{animation:dust2 9.2s ease-in-out infinite;animation-delay:6.1s}
+</style>
+</head>
+<body>
+<svg viewBox="0 0 600 850" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+<defs>
+  <clipPath id="rc"><rect x="22" y="524" width="556" height="58"/></clipPath>
+  <clipPath id="sky"><rect x="22" y="22" width="556" height="506"/></clipPath>
+</defs>
+
+<!-- ═══ SCENE BASE ═══ -->
+<rect width="600" height="850" fill="#0C0806"/>
+<rect x="22" y="22" width="556" height="506" fill="#07101B"/>
+<!-- horizon glow bands -->
+<rect x="22" y="468" width="556" height="26" fill="#1A0C06"/>
+<rect x="22" y="486" width="556" height="18" fill="#271206"/>
+<rect x="22" y="500" width="556" height="12" fill="#341708"/>
+<!-- ground -->
+<rect x="22" y="508" width="556" height="320" fill="#0A0602"/>
+
+<!-- ═══ NILE WATER ═══ -->
+<path d="M22,536 C112,530 210,527 300,530 C390,533 488,537 578,530 L578,578 C488,572 390,570 300,569 C210,570 112,574 22,578 Z" fill="#071524"/>
+
+<!-- ═══ RIVER FLOW SHIMMERS (SMIL) ═══ -->
+<g clip-path="url(#rc)">
+  <rect x="-150" y="534" width="140" height="4" rx="2" fill="#1E506E" opacity="0.72">
+    <animate attributeName="x" from="-150" to="680" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.72;.72;0" keyTimes="0;.08;.92;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-150" y="542" width="110" height="2.5" rx="1.2" fill="#163E56" opacity="0.55">
+    <animate attributeName="x" from="-150" to="680" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.55;.55;0" keyTimes="0;.1;.9;1" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-150" y="549" width="160" height="3.5" rx="1.5" fill="#1A4A66" opacity="0.62">
+    <animate attributeName="x" from="-150" to="680" dur="6s" begin="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.62;.62;0" keyTimes="0;.08;.92;1" dur="6s" begin="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-150" y="557" width="120" height="2.5" rx="1" fill="#163E56" opacity="0.48">
+    <animate attributeName="x" from="-150" to="680" dur="6s" begin="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.48;.48;0" keyTimes="0;.1;.9;1" dur="6s" begin="4.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-150" y="564" width="95" height="2" rx="1" fill="#1E506E" opacity="0.42">
+    <animate attributeName="x" from="-150" to="680" dur="6s" begin=".8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.42;.42;0" keyTimes="0;.1;.9;1" dur="6s" begin=".8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-150" y="571" width="130" height="2" rx="1" fill="#1A4A66" opacity="0.38">
+    <animate attributeName="x" from="-150" to="680" dur="6s" begin="3.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.38;.38;0" keyTimes="0;.1;.9;1" dur="6s" begin="3.8s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<!-- ═══ MOON RAYS ═══ -->
+<g class="mglow" clip-path="url(#sky)">
+  <line x1="462" y1="90" x2="340" y2="528" stroke="#C09035" stroke-width="1" opacity="0.14"/>
+  <line x1="462" y1="90" x2="390" y2="528" stroke="#C09035" stroke-width="0.7" opacity="0.1"/>
+  <line x1="462" y1="90" x2="440" y2="528" stroke="#C09035" stroke-width="0.6" opacity="0.08"/>
+  <line x1="462" y1="90" x2="492" y2="528" stroke="#C09035" stroke-width="0.7" opacity="0.1"/>
+  <line x1="462" y1="90" x2="540" y2="528" stroke="#C09035" stroke-width="1" opacity="0.13"/>
+  <line x1="462" y1="90" x2="580" y2="400" stroke="#C09035" stroke-width="0.6" opacity="0.07"/>
+</g>
+
+<!-- ═══ MOON ═══ -->
+<circle cx="462" cy="90" r="30" fill="#C09035"/>
+<circle cx="478" cy="83" r="27" fill="#07101B"/>
+<!-- halo ring -->
+<circle class="mglow" cx="462" cy="90" r="37" fill="none" stroke="#C09035" stroke-width="1"/>
+
+<!-- ═══ CONSTELLATIONS ═══ -->
+<!-- "The Cattle" — upper-left arc -->
+<polyline class="con1" points="70,53 126,42 214,106 155,128 90,114 70,53"
+  fill="none" stroke="#D4C082" stroke-width="0.9" stroke-linejoin="round"/>
+<!-- constellation vertex dots -->
+<circle class="con1" cx="70" cy="53" r="2.2" fill="#D4C082"/>
+<circle class="con1" cx="126" cy="42" r="2.2" fill="#D4C082"/>
+<circle class="con1" cx="214" cy="106" r="2.2" fill="#D4C082"/>
+<circle class="con1" cx="155" cy="128" r="2.2" fill="#D4C082"/>
+<circle class="con1" cx="90" cy="114" r="2.2" fill="#D4C082"/>
+
+<!-- "The Spear" — center, long shaft descending -->
+<g class="con2">
+  <line x1="496" y1="54" x2="378" y2="134" stroke="#D4C082" stroke-width="0.9" fill="none"/>
+  <line x1="378" y1="134" x2="322" y2="200" stroke="#D4C082" stroke-width="0.9" fill="none"/>
+  <line x1="322" y1="200" x2="284" y2="184" stroke="#D4C082" stroke-width="0.9" fill="none"/>
+  <circle cx="496" cy="54" r="2.2" fill="#D4C082"/>
+  <circle cx="378" cy="134" r="2.2" fill="#D4C082"/>
+  <circle cx="322" cy="200" r="2.2" fill="#D4C082"/>
+  <circle cx="284" cy="184" r="2.2" fill="#D4C082"/>
+</g>
+
+<!-- "The River" — flowing curve through lower sky -->
+<polyline class="con3" points="62,190 152,203 322,200 408,196 524,172"
+  fill="none" stroke="#D4C082" stroke-width="0.9" stroke-linejoin="round"/>
+<circle class="con3" cx="62" cy="190" r="2.2" fill="#D4C082"/>
+<circle class="con3" cx="152" cy="203" r="2.2" fill="#D4C082"/>
+<circle class="con3" cx="322" cy="200" r="2.2" fill="#D4C082"/>
+<circle class="con3" cx="408" cy="196" r="2.2" fill="#D4C082"/>
+<circle class="con3" cx="524" cy="172" r="2.2" fill="#D4C082"/>
+
+<!-- ═══ STARS (twinkling) ═══ -->
+<!-- Row 1 — large, bright -->
+<circle class="tw1 d0"  cx="70"  cy="53"  r="1.5" fill="#C8BA80"/>
+<circle class="tw3 d2"  cx="126" cy="42"  r="1.4" fill="#C8BA80"/>
+<circle class="tw2 d5"  cx="180" cy="70"  r="1.5" fill="#C8BA80"/>
+<circle class="tw5 d8"  cx="236" cy="50"  r="1.3" fill="#C8BA80"/>
+<circle class="tw1 d3"  cx="290" cy="82"  r="1.5" fill="#C8BA80"/>
+<circle class="tw4 d6"  cx="304" cy="40"  r="1.3" fill="#C8BA80"/>
+<circle class="tw2 d1"  cx="352" cy="64"  r="1.5" fill="#C8BA80"/>
+<circle class="tw3 d10" cx="402" cy="46"  r="1.3" fill="#C8BA80"/>
+<circle class="tw1 d7"  cx="452" cy="76"  r="1.5" fill="#C8BA80"/>
+<circle class="tw5 d4"  cx="496" cy="54"  r="1.3" fill="#C8BA80"/>
+<circle class="tw2 d9"  cx="540" cy="42"  r="1.4" fill="#C8BA80"/>
+<!-- Row 2 — medium -->
+<circle class="tw3 d2"  cx="90"  cy="114" r="1.2" fill="#C0B074"/>
+<circle class="tw1 d5"  cx="155" cy="128" r="1.4" fill="#C0B074"/>
+<circle class="tw4 d8"  cx="214" cy="106" r="1.2" fill="#C0B074"/>
+<circle class="tw2 d11" cx="276" cy="142" r="1.4" fill="#C0B074"/>
+<circle class="tw5 d3"  cx="318" cy="98"  r="1.2" fill="#C0B074"/>
+<circle class="tw1 d9"  cx="360" cy="128" r="1.4" fill="#C0B074"/>
+<circle class="tw3 d6"  cx="378" cy="134" r="1.2" fill="#C0B074"/>
+<circle class="tw2 d0"  cx="440" cy="101" r="1.2" fill="#C0B074"/>
+<circle class="tw4 d4"  cx="506" cy="120" r="1.4" fill="#C0B074"/>
+<circle class="tw5 d7"  cx="552" cy="92"  r="1.2" fill="#C0B074"/>
+<!-- Row 3 — smaller -->
+<circle class="tw2 d3"  cx="62"  cy="190" r="1.1" fill="#B0A268"/>
+<circle class="tw4 d7"  cx="152" cy="203" r="1.3" fill="#B0A268"/>
+<circle class="tw1 d10" cx="284" cy="184" r="1.1" fill="#B0A268"/>
+<circle class="tw3 d1"  cx="322" cy="200" r="1.3" fill="#B0A268"/>
+<circle class="tw5 d11" cx="408" cy="196" r="1.1" fill="#B0A268"/>
+<circle class="tw2 d5"  cx="460" cy="210" r="1.3" fill="#B0A268"/>
+<circle class="tw4 d2"  cx="524" cy="172" r="1.1" fill="#B0A268"/>
+<!-- Row 4 — faint -->
+<circle class="tw3 d4"  cx="88"  cy="232" r="0.9" fill="#A09060"/>
+<circle class="tw1 d8"  cx="222" cy="248" r="0.9" fill="#A09060"/>
+<circle class="tw5 d11" cx="388" cy="238" r="0.9" fill="#A09060"/>
+<circle class="tw2 d6"  cx="534" cy="228" r="0.9" fill="#A09060"/>
+<!-- a few extra scattered -->
+<circle class="tw1 d4"  cx="106" cy="165" r="0.8" fill="#988858"/>
+<circle class="tw3 d9"  cx="240" cy="158" r="0.8" fill="#988858"/>
+<circle class="tw5 d2"  cx="466" cy="162" r="0.8" fill="#988858"/>
+<circle class="tw4 d6"  cx="570" cy="148" r="0.8" fill="#988858"/>
+
+<!-- ═══ PAPYRUS REEDS ═══ -->
+<g fill="#181003" stroke="#181003">
+  <line x1="42" y1="508" x2="38" y2="414" stroke-width="2.5"/>
+  <ellipse cx="37" cy="408" rx="5.5" ry="16" transform="rotate(-13,37,408)"/>
+  <line x1="57" y1="508" x2="54" y2="428" stroke-width="2"/>
+  <ellipse cx="53" cy="422" rx="4.5" ry="13" transform="rotate(7,53,422)"/>
+  <line x1="70" y1="508" x2="73" y2="438" stroke-width="1.5"/>
+  <ellipse cx="73" cy="433" rx="3.5" ry="11" transform="rotate(-5,73,433)"/>
+  <line x1="32" y1="508" x2="30" y2="434" stroke-width="1.5"/>
+  <ellipse cx="30" cy="429" rx="3" ry="10" transform="rotate(8,30,429)"/>
+  <line x1="528" y1="508" x2="532" y2="414" stroke-width="2.5"/>
+  <ellipse cx="533" cy="408" rx="5.5" ry="16" transform="rotate(13,533,408)"/>
+  <line x1="543" y1="508" x2="546" y2="428" stroke-width="2"/>
+  <ellipse cx="547" cy="422" rx="4.5" ry="13" transform="rotate(-7,547,422)"/>
+  <line x1="556" y1="508" x2="553" y2="438" stroke-width="1.5"/>
+  <ellipse cx="553" cy="433" rx="3.5" ry="11" transform="rotate(5,553,433)"/>
+  <line x1="568" y1="508" x2="570" y2="434" stroke-width="1.5"/>
+  <ellipse cx="570" cy="429" rx="3" ry="10" transform="rotate(-8,570,429)"/>
+</g>
+
+<!-- ═══ CATTLE ═══ -->
+<g fill="#060402">
+  <ellipse cx="164" cy="498" rx="28" ry="14"/>
+  <circle cx="186" cy="489" r="10"/>
+  <path d="M190,485 C193,479 197,477 199,479" stroke="#060402" stroke-width="1.8" fill="none"/>
+  <path d="M190,485 C193,481 196,481 199,483" stroke="#060402" stroke-width="1.8" fill="none"/>
+  <rect x="143" y="511" width="4.5" height="18" rx="2"/>
+  <rect x="154" y="512" width="4.5" height="19" rx="2"/>
+  <rect x="167" y="512" width="4.5" height="19" rx="2"/>
+  <rect x="178" y="511" width="4.5" height="18" rx="2"/>
+  <ellipse cx="412" cy="502" rx="22" ry="12"/>
+  <circle cx="429" cy="494" r="8"/>
+  <path d="M433,490 C436,485 439,484 441,486" stroke="#060402" stroke-width="1.5" fill="none"/>
+  <rect x="396" y="513" width="4" height="16" rx="2"/>
+  <rect x="406" y="514" width="4" height="17" rx="2"/>
+  <rect x="416" y="514" width="4" height="17" rx="2"/>
+  <rect x="426" y="513" width="4" height="16" rx="2"/>
+  <ellipse cx="504" cy="506" rx="17" ry="9"/>
+  <circle cx="517" cy="500" r="6"/>
+  <path d="M521,497 C524,492 526,491 528,493" stroke="#060402" stroke-width="1.5" fill="none"/>
+  <rect x="491" y="514" width="3" height="14" rx="1.5"/>
+  <rect x="499" y="515" width="3" height="13" rx="1.5"/>
+  <rect x="508" y="515" width="3" height="13" rx="1.5"/>
+  <rect x="516" y="514" width="3" height="14" rx="1.5"/>
+</g>
+
+<!-- ═══ SPEAR + FIGURE ═══ -->
+<line x1="312" y1="192" x2="327" y2="522" stroke="#040302" stroke-width="3.5"/>
+<polygon points="312,192 306,209 316,207" fill="#040302"/>
+<g transform="translate(300,385)" fill="#040302">
+  <circle cx="0" cy="-162" r="14"/>
+  <rect x="-4.5" y="-148" width="9" height="13" rx="2.5"/>
+  <path d="M-13,-135 C-16,-118 -17,-91 -15,-65 C-13,-45 -12,-31 -13,-10 L13,-10 C12,-31 13,-45 15,-65 C17,-91 16,-118 13,-135 Z"/>
+  <path d="M-12,-123 C-19,-109 -25,-86 -27,-63 L-28,-46 C-28,-40 -25,-38 -22,-41 L-21,-58 C-19,-80 -15,-100 -10,-118 Z"/>
+  <path d="M12,-123 C19,-109 24,-88 26,-65 L27,-48 C27,-42 24,-40 21,-43 L20,-60 C18,-82 14,-102 10,-118 Z"/>
+  <path d="M-11,-10 C-14,16 -19,59 -21,100 L-19,144 L-12,144 L-10,100 C-7,59 -4,16 -4,-10 Z"/>
+  <path d="M4,-10 C4,16 7,59 10,100 L12,144 L19,144 L21,100 C19,59 14,16 11,-10 Z"/>
+</g>
+
+<!-- ═══ FLOATING DUST PARTICLES ═══ -->
+<g fill="#C8A45E">
+  <!-- near figure -->
+  <circle class="dp1" cx="285" cy="502" r="1.2"/>
+  <circle class="dp2" cx="312" cy="512" r="0.9"/>
+  <circle class="dp3" cx="328" cy="497" r="1.1"/>
+  <circle class="dp4" cx="266" cy="508" r="0.8"/>
+  <circle class="dp5" cx="344" cy="511" r="1.0"/>
+  <circle class="dp6" cx="296" cy="522" r="0.8"/>
+  <circle class="dp7" cx="275" cy="516" r="0.9"/>
+  <circle class="dp8" cx="355" cy="503" r="0.8"/>
+  <!-- near water horizon -->
+  <circle class="dp3" cx="180" cy="533" r="0.8"/>
+  <circle class="dp5" cx="222" cy="529" r="0.9"/>
+  <circle class="dp1" cx="400" cy="535" r="0.8"/>
+  <circle class="dp7" cx="445" cy="531" r="0.9"/>
+  <circle class="dp4" cx="350" cy="527" r="0.8"/>
+  <circle class="dp2" cx="130" cy="526" r="0.7"/>
+  <circle class="dp6" cx="490" cy="528" r="0.7"/>
+</g>
+
+<!-- ═══ OVERLAY PANELS ═══ -->
+<rect x="22" y="22" width="556" height="181" fill="#0C0806" opacity="0.74"/>
+<rect x="22" y="664" width="556" height="164" fill="#0C0806" opacity="0.74"/>
+
+<!-- ═══ BORDER FRAME ═══ -->
+<rect x="11" y="11" width="578" height="828" fill="none" stroke="#421A04" stroke-width="2"/>
+<rect x="18" y="18" width="564" height="814" fill="none" stroke="#7E4418" stroke-width="0.6"/>
+
+<!-- ═══ DIAMOND CHAINS ═══ -->
+<!-- TOP -->
+<line x1="18" y1="40" x2="582" y2="40" stroke="#7E4418" stroke-width="0.4" opacity="0.4"/>
+<g fill="#A86224">
+  <polygon points="18,40 29,31 40,40 29,49"/>
+  <polygon points="70,40 76,36 82,40 76,44" opacity="0.7"/><polygon points="110,40 116,36 122,40 116,44" opacity="0.55"/>
+  <polygon points="150,40 156,36 162,40 156,44" opacity="0.7"/><polygon points="190,40 196,36 202,40 196,44" opacity="0.55"/>
+  <polygon points="230,40 236,36 242,40 236,44" opacity="0.7"/><polygon points="270,40 276,36 282,40 276,44" opacity="0.55"/>
+  <polygon points="297,40 300,36 303,40 300,44" opacity="0.9"/><polygon points="330,40 336,36 342,40 336,44" opacity="0.55"/>
+  <polygon points="370,40 376,36 382,40 376,44" opacity="0.7"/><polygon points="410,40 416,36 422,40 416,44" opacity="0.55"/>
+  <polygon points="450,40 456,36 462,40 456,44" opacity="0.7"/><polygon points="490,40 496,36 502,40 496,44" opacity="0.55"/>
+  <polygon points="530,40 536,36 542,40 536,44" opacity="0.7"/>
+  <polygon points="560,40 571,31 582,40 571,49"/>
+</g>
+<!-- BOTTOM -->
+<line x1="18" y1="810" x2="582" y2="810" stroke="#7E4418" stroke-width="0.4" opacity="0.4"/>
+<g fill="#A86224">
+  <polygon points="18,810 29,801 40,810 29,819"/>
+  <polygon points="70,810 76,806 82,810 76,814" opacity="0.7"/><polygon points="110,810 116,806 122,810 116,814" opacity="0.55"/>
+  <polygon points="150,810 156,806 162,810 156,814" opacity="0.7"/><polygon points="190,810 196,806 202,810 196,814" opacity="0.55"/>
+  <polygon points="230,810 236,806 242,810 236,814" opacity="0.7"/><polygon points="270,810 276,806 282,810 276,814" opacity="0.55"/>
+  <polygon points="297,810 300,806 303,810 300,814" opacity="0.9"/><polygon points="330,810 336,806 342,810 336,814" opacity="0.55"/>
+  <polygon points="370,810 376,806 382,810 376,814" opacity="0.7"/><polygon points="410,810 416,806 422,810 416,814" opacity="0.55"/>
+  <polygon points="450,810 456,806 462,810 456,814" opacity="0.7"/><polygon points="490,810 496,806 502,810 496,814" opacity="0.55"/>
+  <polygon points="530,810 536,806 542,810 536,814" opacity="0.7"/>
+  <polygon points="560,810 571,801 582,810 571,819"/>
+</g>
+<!-- LEFT -->
+<line x1="15" y1="18" x2="15" y2="832" stroke="#7E4418" stroke-width="0.4" opacity="0.4"/>
+<g fill="#A86224">
+  <polygon points="7,78 15,70 23,78 15,86" opacity="0.7"/><polygon points="7,140 15,132 23,140 15,148" opacity="0.55"/>
+  <polygon points="7,202 15,194 23,202 15,210" opacity="0.7"/><polygon points="7,264 15,256 23,264 15,272" opacity="0.55"/>
+  <polygon points="7,326 15,318 23,326 15,334" opacity="0.7"/><polygon points="7,388 15,380 23,388 15,396" opacity="0.55"/>
+  <polygon points="7,450 15,442 23,450 15,458" opacity="0.7"/><polygon points="7,512 15,504 23,512 15,520" opacity="0.55"/>
+  <polygon points="7,574 15,566 23,574 15,582" opacity="0.7"/><polygon points="7,636 15,628 23,636 15,644" opacity="0.55"/>
+  <polygon points="7,698 15,690 23,698 15,706" opacity="0.7"/><polygon points="7,760 15,752 23,760 15,768" opacity="0.55"/>
+</g>
+<!-- RIGHT -->
+<line x1="585" y1="18" x2="585" y2="832" stroke="#7E4418" stroke-width="0.4" opacity="0.4"/>
+<g fill="#A86224">
+  <polygon points="577,78 585,70 593,78 585,86" opacity="0.7"/><polygon points="577,140 585,132 593,140 585,148" opacity="0.55"/>
+  <polygon points="577,202 585,194 593,202 585,210" opacity="0.7"/><polygon points="577,264 585,256 593,264 585,272" opacity="0.55"/>
+  <polygon points="577,326 585,318 593,326 585,334" opacity="0.7"/><polygon points="577,388 585,380 593,388 585,396" opacity="0.55"/>
+  <polygon points="577,450 585,442 593,450 585,458" opacity="0.7"/><polygon points="577,512 585,504 593,512 585,520" opacity="0.55"/>
+  <polygon points="577,574 585,566 593,574 585,582" opacity="0.7"/><polygon points="577,636 585,628 593,636 585,644" opacity="0.55"/>
+  <polygon points="577,698 585,690 593,698 585,706" opacity="0.7"/><polygon points="577,760 585,752 593,760 585,768" opacity="0.55"/>
+</g>
+
+<!-- ═══ TITLE ═══ -->
+<line x1="132" y1="92" x2="468" y2="92" stroke="#6E3C12" stroke-width="0.8"/>
+<polygon points="127,92 140,86 140,98" fill="#8C5018"/>
+<polygon points="473,92 460,86 460,98" fill="#8C5018"/>
+<polygon points="297,92 300,88 303,92 300,96" fill="#8C5018" opacity="0.6"/>
+
+<text x="300" y="130"
+  font-family="'Cinzel','Book Antiqua',Georgia,serif"
+  font-size="25" fill="#E4D0A8" text-anchor="middle" letter-spacing="7" font-weight="700">THE MUONYJANG</text>
+<text x="300" y="184"
+  font-family="'Cinzel','Book Antiqua',Georgia,serif"
+  font-size="50" fill="#EDE0C4" text-anchor="middle" letter-spacing="10" font-weight="400">CODEX</text>
+
+<line x1="132" y1="200" x2="468" y2="200" stroke="#6E3C12" stroke-width="0.8"/>
+<polygon points="127,200 140,194 140,206" fill="#8C5018"/>
+<polygon points="473,200 460,194 460,206" fill="#8C5018"/>
+<polygon points="297,200 300,196 303,200 300,204" fill="#8C5018" opacity="0.6"/>
+
+<!-- ═══ BOTTOM TEXT ═══ -->
+<g transform="translate(300,684)" fill="#6E3C12">
+  <line x1="-66" y1="0" x2="-22" y2="0" stroke="#6E3C12" stroke-width="0.8"/>
+  <polygon points="-22,-7 -14,0 -22,7 -30,0"/>
+  <rect x="-5" y="-5" width="10" height="10" rx="2" opacity="0.5"/>
+  <polygon points="14,0 22,-7 30,0 22,7"/>
+  <line x1="22" y1="0" x2="66" y2="0" stroke="#6E3C12" stroke-width="0.8"/>
+</g>
+<text x="300" y="714"
+  font-family="'Cormorant Garamond',Georgia,serif"
+  font-size="12" fill="#B87224" text-anchor="middle" letter-spacing="4.5">AN EXPLORATION OF NARRATIVES</text>
+<text x="300" y="737"
+  font-family="'Cormorant Garamond',Georgia,serif"
+  font-size="12" fill="#B87224" text-anchor="middle" letter-spacing="4.5">AND STORIES THROUGH AGES</text>
+<line x1="196" y1="753" x2="404" y2="753" stroke="#4E2608" stroke-width="0.5"/>
+<text x="300" y="772"
+  font-family="'Cormorant Garamond',Georgia,serif"
+  font-size="9.5" fill="#72380E" text-anchor="middle" letter-spacing="3.5">DINKA PEOPLE · SOUTH SUDAN</text>
+<text x="300" y="812"
+  font-family="'Cinzel',Georgia,serif"
+  font-size="7.5" fill="#4E2206" text-anchor="middle" letter-spacing="3">PORTFOLIO EDITION</text>
+
+</svg>
+</body>
+</html>
